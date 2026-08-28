@@ -1,0 +1,6 @@
+{
+  "name": "CoServe",
+  "description": "Cooperative Gig Services Platform for Household & Community Services - Affordable, Trusted, and Hyperlocal.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
